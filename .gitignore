@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# Local checkpoints (large; SAE lives on HF Hub)
+/checkpoints/
+/data/
+*.pt
+*.safetensors
+*.bin
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+.env
+.env.local

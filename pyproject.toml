@@ -1,0 +1,24 @@
+[project]
+name = "sae-under-quantization"
+version = "0.1.0"
+description = "Sparse autoencoder feature stability under int8 / nf4 quantization of Qwen2.5-0.5B."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.3",
+    "transformers>=4.40",
+    "huggingface_hub>=0.23",
+    "datasets>=2.19",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+    "bitsandbytes>=0.43",
+    "safetensors>=0.4",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
